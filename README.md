@@ -16,5 +16,6 @@ This project is not endorsed by or affiliated with EA or its licensors.
 `version` is `season.split.patch`, for example `31.1.0` = Season 31, Split 1. The
 last number goes up for minor patches and tweaks within a split.
 
+- `31.2.0`: Nemesis, Prowler (2026-12-27).
 - `31.1.1`: same patterns as 31.1.0, published to test the online update.
 - `31.1.0`: Season 31 patterns, as built into app 0.2.0.
