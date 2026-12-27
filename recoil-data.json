@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "31.2.0",
+ "version": "31.2.1",
  "published": "2026-12-27",
  "minAppVersion": "0.2.0",
  "weapons": {
@@ -1055,7 +1055,8 @@
      18,
      -256
     ]
-   ]
+   ],
+   "strafes": "LLLLLLLLRRRRRLLLLRRRRRLLLLRRRLLLL"
   },
   "C.A.R. SMG": {
    "name": "C.A.R.",
@@ -1599,7 +1600,8 @@
        -17,
        -206
       ]
-     ]
+     ],
+     "strafes": "RRRRRRLLLLLRRRRRRRRRRLLLLLLLLRRRRRRRR"
     }
    },
    "season": 31,
@@ -1746,7 +1748,8 @@
      -33,
      -231
     ]
-   ]
+   ],
+   "strafes": "RRRRRLLLLLLRRRRRRRRRRLLLLLLLLRRRRRR"
   },
   "Hemlok Burst AR": {
    "name": "Hemlok",
@@ -2268,7 +2271,8 @@
      -37,
      -332
     ]
-   ]
+   ],
+   "strafes": "LLRRRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRR"
   },
   "Devotion": {
    "name": "Devotion",
@@ -2887,7 +2891,8 @@
      -10,
      -380
     ]
-   ]
+   ],
+   "strafes": "RRRRRRRRRRRRRRRRRRLLLLLLLRRRLLLLLLLLRRRLLLLRRRRRRRRLLLLLLL"
   },
   "L-Star": {
    "name": "L-STAR",
@@ -3047,7 +3052,8 @@
      23,
      -432
     ]
-   ]
+   ],
+   "strafes": "RRRLLLLLLLLLRRRLLRRLLLLRRRLLLLLLLL"
   },
   "RE-45 Auto": {
    "name": "RE-45",
@@ -3517,7 +3523,8 @@
      -24,
      -207
     ]
-   ]
+   ],
+   "strafes": "LLLLLLLLLLRRRRLLLLRRRRRRRRRRRLLL"
   }
  }
 }
